@@ -1,6 +1,7 @@
 # AISVN Robot Platform - readme.md
 [![MIT license](https://img.shields.io/github/license/kreier/aisvn?color=brightgreen)](https://kreier.mit-license.org/)
-[![Build Status](https://travis-ci.com/kreier/aisvn.svg?branch=master)](https://travis-ci.com/kreier/aisvn)
+[![Deploy GitHub Pages](https://github.com/kreier/aisvn/actions/workflows/pages.yml/badge.svg)](https://github.com/kreier/aisvn/actions/workflows/pages.yml)
+
 
 Platform standards for robot builds at AISVN
 
