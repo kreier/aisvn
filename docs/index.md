@@ -1,6 +1,6 @@
 [![GitHub release](https://img.shields.io/github/release/kreier/aisvn.svg)](https://GitHub.com/kreier/aisvn/releases/)
 [![MIT license](https://img.shields.io/github/license/kreier/aisvn?color=brightgreen)](https://kreier.mit-license.org/)
-[![pages-build-deployment](https://github.com/kreier/aisvn/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/kreier/aisvn/actions/workflows/pages/pages-build-deployment)
+[![Deploy GitHub Pages](https://github.com/kreier/aisvn/actions/workflows/pages.yml/badge.svg)](https://github.com/kreier/aisvn/actions/workflows/pages.yml)
 
 Platform standards for robot builds at AISVN in 2019. It includes hardware definitions and API calls.
 
